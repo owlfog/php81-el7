@@ -2,11 +2,29 @@
 
 [![Build RPM and publish yum repo](https://github.com/owlfog/php81-el7/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/owlfog/php81-el7/actions/workflows/pages.yml)
 
-Сборка PHP `8.1.34-7.el7.rhcustom` для EL7 x86_64 на основе Remi SCL.
-Используется официальный SRPM `php81-php-8.1.34-6.remi.src.rpm` с бэкпортами
-security-исправлений, включая `CVE-2026-109618` и `CVE-2026-109619`.
-Release 7 добавляет определение TLS-констант по заголовкам libcurl, учитывая
-бэкпорты EL7 без изменения upstream-номера версии библиотеки.
+Сборка PHP `8.1.34-8.el7.rhcustom` для EL7 x86_64 на основе Remi SCL.
+База упаковки — официальный SRPM `php81-php-8.1.34-6.remi.src.rpm`;
+security-патчи обновлены до Remi `8.1.34-7` от 18 ноября 2026 года.
+Исправление TLS-констант curl для бэкпортированных заголовков EL7 сохранено.
+
+Включены исправления `CVE-2026-129289`, `CVE-2026-127960`,
+`CVE-2026-128090`, `CVE-2026-129496`, `CVE-2026-129291`,
+`CVE-2026-126714`, `CVE-2026-128064`, а также сопутствующие
+`CVE-2026-129538`, `CVE-2026-129292`, `CVE-2026-15353`,
+`CVE-2026-129506` и `CVE-2024-11235`.
+Для `CVE-2026-115560` сохранено принудительное отключение upload progress
+октябрьским патчем; ноябрьский патч также отключает его по умолчанию.
+`CVE-2026-129182` и `CVE-2026-129474` относятся к PHP 8.5,
+`CVE-2026-129481` — к PHP 8.3 и новее. Эти три CVE к PHP 8.1 не применяются.
+
+Кумулятивные патчи получены 19 ноября 2026 года из
+[официального Git Remi](https://git.remirepo.net/cgit/rpms/scl-php81/php.git/):
+
+- [php-from-8.2.35-to-8.1.patch](https://git.remirepo.net/cgit/rpms/scl-php81/php.git/plain/php-from-8.2.35-to-8.1.patch), SHA256 `fc4ecc84ece1638a7f85a1c679fd56b7587d3c0c10a102e004eec728db39531f`;
+- [php-from-8.2.36-to-8.1.patch](https://git.remirepo.net/cgit/rpms/scl-php81/php.git/plain/php-from-8.2.36-to-8.1.patch), SHA256 `947ba7ab92971e75964ea4a8ac6da64091408a64048561b1b4087c4ef047d2df`.
+
+Применимость исправлений сверяется с [PHP changelog](https://www.php.net/ChangeLog-8.php#8.2.36)
+и [официальными advisories](https://github.com/php/php-src/security/advisories).
 
 Сохраняются имена RPM `php81-php-*`, пути `/opt/remi/php81`,
 `/etc/opt/remi/php81` и unit `php81-php-fpm`. Конфиги используют
@@ -29,10 +47,10 @@ make repo
 make all
 ```
 
-Другой release:
+Параметры release и числа параллельных задач:
 
 ```bash
-make rpm RELEASE=7 JOBS=4
+make rpm RELEASE=8 JOBS=4
 ```
 
 Результаты:

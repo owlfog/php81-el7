@@ -12,7 +12,6 @@ fee1ef9da805c498407ce1dc8ec26f0891b002b04947a752fb80e6d39761e058  packaging/SOUR
 8200a1361b6472cb97bb7c867983205b127374e3add6b4ff0b5816b73c8edc31  packaging/SOURCES/php-7.4.33-bash53.patch
 c7736d68fd76c26a27a3f4c3e53ebb2f97cbe0017c442722d2fdf896115454d0  packaging/SOURCES/php-8.0.0-embed.patch
 1d2e5ce4a58fde146c9c0c77c593a0abbf627a0b6ed2766fc4023dc858b7e7e0  packaging/SOURCES/php-8.0.7-argon2.patch
-5eff7cb9cf020dc451d9c74e1962cbc23e6dabb9f2a75402f6188e8e191603c6  packaging/SOURCES/php-8.1-cve-2026-109618.patch
 729bfdf88f7be05dccc459075855a407cdd77302bbb806b896f6f1ff531d4634  packaging/SOURCES/php-8.1.0-libdb.patch
 6a74720c910c3e9571cd3b51c8df1b1f5e37cdf6f75d358b59ddd57c690327d0  packaging/SOURCES/php-8.1.0-parser.patch
 b47774bf8b15887cfe9bb9979d428b73553213cb2380fd496f484dd9c76eae21  packaging/SOURCES/php-8.1.0-phpinfo.patch
@@ -39,6 +38,8 @@ c08991a6a7479ed2707356680c34bc6ea4a2c8b11630e15aca589cf359fc1858  packaging/SOUR
 b3003b92f4d644f034f99cc8e06a52305a2b3f5bbeee843f351e8b2ec6a2950f  packaging/SOURCES/php-fpm.sysconfig
 846297e91ba02bd0e29b6635eeddcca01a7ad4faf5a8f27113543804331d0328  packaging/SOURCES/php-fpm.wants
 b8dfca3e9edc52dc74263a67a0876661ed3b6ec2bf408ba090ea853955ffa01f  packaging/SOURCES/php-from-8.2.34-to-8.1.patch
+fc4ecc84ece1638a7f85a1c679fd56b7587d3c0c10a102e004eec728db39531f  packaging/SOURCES/php-from-8.2.35-to-8.1.patch
+947ba7ab92971e75964ea4a8ac6da64091408a64048561b1b4087c4ef047d2df  packaging/SOURCES/php-from-8.2.36-to-8.1.patch
 5c7f12a678ad95961a688d564c55a5ac8cd405d24b3ac7a71fa7ba3cec53f1cf  packaging/SOURCES/php-gh22643.patch
 f45f853e31f3586802d482c43c8a291f84368dc467d05e353b900d20f0096223  packaging/SOURCES/php-keyring.gpg
 1ae4b506066eeae8e114575293d2468000e4f99f4c6c7930426d3c0f1dc6a748  packaging/SOURCES/php.conf
