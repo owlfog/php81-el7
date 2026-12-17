@@ -12,7 +12,7 @@ RUN yum -y install ca-certificates curl yum-utils rpm-build rpm-sign \
       oracle-instantclient-devel-21.16.0.0.0-1
 
 COPY packaging/SPECS/php.spec.in /tmp/php.spec.in
-RUN sed 's/@RELEASE@/8/' /tmp/php.spec.in > /tmp/php.spec && \
+RUN sed 's/@RELEASE@/9/' /tmp/php.spec.in > /tmp/php.spec && \
     yum-builddep -y --define 'scl php81' --define '_with_oci8 1' /tmp/php.spec && \
     yum clean all && rm -rf /var/cache/yum /tmp/php.spec*
 

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-PHP_RELEASE="${PHP_RELEASE:-8}"
+PHP_RELEASE="${PHP_RELEASE:-9}"
 BUILD_JOBS="${BUILD_JOBS:-2}"
 [[ "$PHP_RELEASE" =~ ^[0-9]+$ && "$BUILD_JOBS" =~ ^[1-9][0-9]*$ ]] || exit 2
 RPM_TOPDIR="$PWD/build/rpmbuild"

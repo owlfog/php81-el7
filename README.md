@@ -2,29 +2,30 @@
 
 [![Build RPM and publish yum repo](https://github.com/owlfog/php81-el7/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/owlfog/php81-el7/actions/workflows/pages.yml)
 
-Сборка PHP `8.1.34-8.el7.rhcustom` для EL7 x86_64 на основе Remi SCL.
-База упаковки — официальный SRPM `php81-php-8.1.34-6.remi.src.rpm`;
-security-патчи обновлены до Remi `8.1.34-7` от 18 ноября 2026 года.
-Исправление TLS-констант curl для бэкпортированных заголовков EL7 сохранено.
+Сборка PHP `8.1.34-9.el7.rhcustom` для EL7 x86_64 на основе Remi SCL.
+База упаковки — `php81-php-8.1.34-6.remi.src.rpm`. Патчи безопасности
+синхронизированы с [исходным RPM Remi 8.1.34-9](https://rpms.remirepo.net/SRPMS/php81-php-8.1.34-9.remi.src.rpm).
+Исправление TLS-констант curl для заголовков EL7 сохранено.
 
-Включены исправления `CVE-2026-129289`, `CVE-2026-127960`,
-`CVE-2026-128090`, `CVE-2026-129496`, `CVE-2026-129291`,
-`CVE-2026-126714`, `CVE-2026-128064`, а также сопутствующие
-`CVE-2026-129538`, `CVE-2026-129292`, `CVE-2026-15353`,
-`CVE-2026-129506` и `CVE-2024-11235`.
-Для `CVE-2026-115560` сохранено принудительное отключение upload progress
-октябрьским патчем; ноябрьский патч также отключает его по умолчанию.
-`CVE-2026-129182` и `CVE-2026-129474` относятся к PHP 8.5,
-`CVE-2026-129481` — к PHP 8.3 и новее. Эти три CVE к PHP 8.1 не применяются.
+Декабрьский бэкпорт [PHP 8.2.37](https://www.php.net/ChangeLog-8.php#8.2.37)
+включает исправления для 15 CVE.
 
-Кумулятивные патчи получены 19 ноября 2026 года из
-[официального Git Remi](https://git.remirepo.net/cgit/rpms/scl-php81/php.git/):
+- Временные файлы запросов и страница статуса FPM — `CVE-2024-8928`, `CVE-2026-150387`.
+- MySQL и PDO Firebird — `CVE-2026-151070`, `CVE-2026-151083`, `CVE-2026-151112`.
+- Экранирование команд — `CVE-2026-128988`, `CVE-2026-150185`.
+- OPcache и JIT — `CVE-2026-150690`, `CVE-2026-150691`.
+- Apache — `CVE-2026-150630`, `CVE-2026-151113`.
+- SOAP — `CVE-2026-151055`, `CVE-2026-151056`.
+- Часовые пояса и сессии — `CVE-2026-150739`, `CVE-2026-150728`.
 
-- [php-from-8.2.35-to-8.1.patch](https://git.remirepo.net/cgit/rpms/scl-php81/php.git/plain/php-from-8.2.35-to-8.1.patch), SHA256 `fc4ecc84ece1638a7f85a1c679fd56b7587d3c0c10a102e004eec728db39531f`;
-- [php-from-8.2.36-to-8.1.patch](https://git.remirepo.net/cgit/rpms/scl-php81/php.git/plain/php-from-8.2.36-to-8.1.patch), SHA256 `947ba7ab92971e75964ea4a8ac6da64091408a64048561b1b4087c4ef047d2df`.
+Для `CVE-2026-115560` сохранено принудительное отключение session upload progress.
+В обновлённом ноябрьском патче Remi убрал исправление `CVE-2024-11235`,
+которое относилось к PHP 8.3 и новее. Условия применимости опубликованы
+в [бюллетенях PHP](https://github.com/php/php-src/security/advisories).
 
-Применимость исправлений сверяется с [PHP changelog](https://www.php.net/ChangeLog-8.php#8.2.36)
-и [официальными advisories](https://github.com/php/php-src/security/advisories).
+SHA256 исходного RPM Remi — `01e5a1101a69211772e7a22fedeec43cd9db3b25d4a62d64fd624a13e6863f04`.
+Патчи из него сохранены без изменений. Их контрольные суммы записаны
+в [packaging/SHA256SUMS](packaging/SHA256SUMS).
 
 Сохраняются имена RPM `php81-php-*`, пути `/opt/remi/php81`,
 `/etc/opt/remi/php81` и unit `php81-php-fpm`. Конфиги используют
@@ -50,7 +51,7 @@ make all
 Параметры release и числа параллельных задач:
 
 ```bash
-make rpm RELEASE=8 JOBS=4
+make rpm RELEASE=9 JOBS=4
 ```
 
 Результаты:

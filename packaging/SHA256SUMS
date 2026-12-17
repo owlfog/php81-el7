@@ -39,7 +39,8 @@ b3003b92f4d644f034f99cc8e06a52305a2b3f5bbeee843f351e8b2ec6a2950f  packaging/SOUR
 846297e91ba02bd0e29b6635eeddcca01a7ad4faf5a8f27113543804331d0328  packaging/SOURCES/php-fpm.wants
 b8dfca3e9edc52dc74263a67a0876661ed3b6ec2bf408ba090ea853955ffa01f  packaging/SOURCES/php-from-8.2.34-to-8.1.patch
 fc4ecc84ece1638a7f85a1c679fd56b7587d3c0c10a102e004eec728db39531f  packaging/SOURCES/php-from-8.2.35-to-8.1.patch
-947ba7ab92971e75964ea4a8ac6da64091408a64048561b1b4087c4ef047d2df  packaging/SOURCES/php-from-8.2.36-to-8.1.patch
+144b5bc20eeb5b3b91776d0e06600deaa55f1903c31626386e2f9b8c0a28ec56  packaging/SOURCES/php-from-8.2.36-to-8.1.patch
+cbc5c4a46cc1c885b5bb44ce1bc069fc7c8a6a7891591fdcfd0299a76d46bfd2  packaging/SOURCES/php-from-8.2.37-to-8.1.patch
 5c7f12a678ad95961a688d564c55a5ac8cd405d24b3ac7a71fa7ba3cec53f1cf  packaging/SOURCES/php-gh22643.patch
 f45f853e31f3586802d482c43c8a291f84368dc467d05e353b900d20f0096223  packaging/SOURCES/php-keyring.gpg
 1ae4b506066eeae8e114575293d2468000e4f99f4c6c7930426d3c0f1dc6a748  packaging/SOURCES/php.conf

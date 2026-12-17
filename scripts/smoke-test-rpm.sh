@@ -3,7 +3,7 @@ set -euo pipefail
 
 PHP=/opt/remi/php81/root/usr/bin/php
 FPM=/opt/remi/php81/root/usr/sbin/php-fpm
-PHP_RELEASE="${PHP_RELEASE:-8}"
+PHP_RELEASE="${PHP_RELEASE:-9}"
 [[ "$PHP_RELEASE" =~ ^[0-9]+$ ]] || exit 2
 # Exercise a legacy collection runtime; build macros are not needed here.
 rpm -e php81-build

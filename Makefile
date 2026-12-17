@@ -1,6 +1,6 @@
 DOCKER ?= docker
 IMAGE ?= php81-rpm-el7:local
-RELEASE ?= 8
+RELEASE ?= 9
 JOBS ?= 2
 PAGES_BASE_URL ?=
 REPO_DIR ?= dist/repo/el7/x86_64

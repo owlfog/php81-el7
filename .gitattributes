@@ -1,0 +1,2 @@
+# Сохраняем исходные патчи Remi побайтно, включая пробелы в строках контекста.
+packaging/SOURCES/php-from-*-to-8.1.patch -text -whitespace
